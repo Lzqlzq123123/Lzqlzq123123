@@ -1,6 +1,9 @@
-![ZhiQiang Liu · Tianjin University · Robotics and Physics Simulation](./assets/robotics.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/robotics.svg">
+  <img width="100%" alt="PrimeU simulation array and G1 badminton rallies, body mesh and hand tracking, and real robot hand demonstrations" src="./assets/robotics.webp">
+</picture>
 
-I'm a student at Tianjin University. I work on mapping human motion to robots, controlling how their joints move, and testing those motions in simulation.
+I'm **ZhiQiang Liu**, a student at Tianjin University. I work on robot learning, motion capture and teleoperation. The banner shows my G1 badminton simulations, 3D pose tracking and real robot hand tests.
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-17568C?style=flat-square&logo=cplusplus&logoColor=white)
