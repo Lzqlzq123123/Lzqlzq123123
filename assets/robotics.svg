@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="254" viewBox="0 0 1080 254" role="img" aria-labelledby="title desc">
+  <title id="title">ZhiQiang Liu · Tianjin University</title>
+  <desc id="desc">Robotics and physics simulation. A planar robot arm reaches along a dotted path.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.25">
+      <stop stop-color="#0b182d"/><stop offset="1" stop-color="#103447"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0H26" fill="none" stroke="#7dd3df" stroke-opacity=".18"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="black"/><stop offset=".6" stop-color="white"/></linearGradient>
+    <mask id="m"><rect x="450" width="630" height="254" fill="url(#fade)"/></mask>
+    <g id="joint">
+      <circle r="22" fill="#102738" stroke="#ddf6f6" stroke-width="3"/>
+      <circle r="13" fill="#174151" stroke="#5ce0cb" stroke-width="2"/>
+      <circle r="5" fill="#78ebd4"/>
+    </g>
+  </defs>
+  <rect width="1080" height="254" fill="url(#bg)" rx="16"/>
+  <rect x="450" width="630" height="254" fill="url(#grid)" mask="url(#m)" rx="16"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <path d="M48 56h34" stroke="#65e5ce" stroke-width="4"/>
+    <text x="96" y="62" font-size="18" letter-spacing="3" font-weight="bold" fill="#75e8d4">TIANJIN UNIVERSITY</text>
+    <text x="44" y="142" font-size="72" font-weight="bold" letter-spacing="-2" fill="#f6fcff">ZhiQiang Liu</text>
+    <text x="48" y="198" font-size="28" fill="#c2d9e7">Robotics &amp; Physics Simulation</text>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g fill="none" stroke="#77d7de">
+      <path d="M625 220H1026M700 32V232" stroke-opacity=".38" stroke-dasharray="4 7"/>
+      <path d="M700 190L665 69L793 113" stroke-width="2" opacity=".4"/>
+      <circle cx="665" cy="69" r="11" opacity=".4"/>
+      <path d="M793 113C809 176 899 225 968 149" stroke="#ffbf75" stroke-width="3" stroke-dasharray="2 8"/>
+      <circle cx="793" cy="113" r="5" stroke="#ffbf75" stroke-width="2"/>
+    </g>
+    <path d="M655 219V210L675 205L684 179H716L726 205L745 210V219Z" fill="#1b4052" stroke="#b9e9ea" stroke-width="3"/>
+    <path d="M628 220H770" stroke="#86d3d4" stroke-width="3"/>
+    <path d="M700 190L773 87L904 54" fill="none" stroke="#d3f1f3" stroke-width="33"/>
+    <path d="M700 190L773 87L904 54" fill="none" stroke="#245466" stroke-width="26"/>
+    <path d="M722 159L751 118M815 77L872 62" stroke="#64dfcb" stroke-width="5"/>
+    <path d="M904 54L944 112" stroke="#bcebed" stroke-width="19"/>
+    <path d="M904 54L944 112" stroke="#245466" stroke-width="12"/>
+    <use xlink:href="#joint" x="700" y="190"/>
+    <use xlink:href="#joint" x="773" y="87"/>
+    <g transform="translate(904 54) scale(.78)"><use xlink:href="#joint"/></g>
+    <g transform="translate(944 112) rotate(-34)">
+      <path d="M-18 0H18V11H-18Z" stroke="#cbf5f3" fill="#214556" stroke-width="3"/>
+      <path d="M-15 12V34L-9 40M15 12V34L9 40" fill="none" stroke="#68e2cd" stroke-width="5"/>
+    </g>
+    <circle cx="968" cy="149" r="6" fill="#ffbf75"/>
+  </g>
+</svg>
