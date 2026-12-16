@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/robotics.svg">
-  <img width="100%" alt="PrimeU simulation array and G1 badminton rallies, body mesh and hand tracking, and real robot hand demonstrations" src="./assets/robotics.webp">
+  <img width="100%" alt="Parallel PrimeU simulations and G1 badminton, 13 motion capture views, and 37 RoboCybo household tasks" src="./assets/robotics.webp">
 </picture>
 
-I'm **ZhiQiang Liu**, a student at Tianjin University. I work on robot learning, motion capture and teleoperation. The banner shows my G1 badminton simulations, 3D pose tracking and real robot hand tests.
+I'm **ZhiQiang Liu**, a student at Tianjin University. I work on robot learning, motion capture and teleoperation. The clips above show G1 badminton rallies, 3D body and hand tracking, and trials of 37 household tasks across 13 RoboCybo scenes.
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-17568C?style=flat-square&logo=cplusplus&logoColor=white)
