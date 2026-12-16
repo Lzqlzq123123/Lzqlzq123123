@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/robotics.svg">
-  <img width="100%" alt="Parallel PrimeU simulations and G1 badminton, 13 motion capture views, and 37 RoboCybo household tasks" src="./assets/robotics.webp">
+  <img width="100%" alt="Parallel PrimeU simulations and G1 badminton, 13 motion capture views, and 37 RoboCybo household tasks" src="./assets/robotics-rally.svg">
 </picture>
 
 I'm **ZhiQiang Liu**, a student at Tianjin University. I work on robot learning, motion capture and teleoperation. The clips above show G1 badminton rallies, 3D body and hand tracking, and trials of 37 household tasks across 13 RoboCybo scenes.
